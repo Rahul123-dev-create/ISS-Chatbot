@@ -69,7 +69,7 @@ app.use(cookieParser());
 
 connectDB();
 
-// Public routes
+// Public routes.
 app.use('/api/auth', userAuthRoutes);
 app.use("/api/chatbot", chatbotRoutes);
 app.use('/api/categories', categoryRoutes);
